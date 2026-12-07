@@ -1,0 +1,2313 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>鄭中人老師工作進度與生涯檔案總地圖</title>
+  <style>
+    :root {
+      --bg-page: #FAF8F4;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3EFE6;
+      --bg-amber: #FDF6EC;
+      --bg-navy-soft: #EEF4F7;
+      --bg-pine-soft: #EDF5F1;
+      --border-stone: #E5DDD0;
+      --border-strong: #D1C5B4;
+      --text-ink: #1F2421;
+      --text-muted: #5A625D;
+      --navy: #1E4359;
+      --navy-hover: #163344;
+      --pine: #255946;
+      --amber: #8C4A1C;
+      --amber-border: #E5C69D;
+      --danger: #9B2C2C;
+      --shadow-sm: 0 2px 8px rgba(31, 36, 33, 0.05);
+      --shadow-md: 0 8px 24px rgba(31, 36, 33, 0.08);
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+      --font-sans: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      --base-font-size: 16px;
+      --content-max-width: 840px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: var(--base-font-size);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-ink);
+      font-family: var(--font-sans);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--navy);
+      line-height: 1.4;
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 1em 0;
+    }
+
+    ul, ol {
+      margin: 0 0 1.1em 0;
+      padding-left: 1.4em;
+    }
+
+    li {
+      margin-bottom: 0.45em;
+    }
+
+    code.inline-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--bg-subtle);
+      color: var(--navy);
+      padding: 0.14em 0.44em;
+      border-radius: 5px;
+      border: 1px solid var(--border-stone);
+      word-break: break-word;
+    }
+
+    button {
+      font-family: var(--font-sans);
+      cursor: pointer;
+    }
+
+    /* 密碼門頁 */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: radial-gradient(circle at top, #F5EFE4 0%, #FAF8F4 65%);
+    }
+
+    .lock-screen[hidden] {
+      display: none !important;
+    }
+
+    .lock-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 32px 28px;
+    }
+
+    .lock-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--pine);
+      background: var(--bg-pine-soft);
+      border: 1px solid #CBE0D5;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .lock-title {
+      font-size: 1.45rem;
+      margin-bottom: 8px;
+    }
+
+    .lock-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .lock-field-label {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-ink);
+    }
+
+    .lock-input-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .lock-input {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      padding: 10px 14px;
+      font-size: 1rem;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: #FFFDF9;
+      color: var(--text-ink);
+    }
+
+    .lock-input:focus {
+      outline: 2px solid var(--navy);
+      outline-offset: 1px;
+      border-color: var(--navy);
+    }
+
+    .btn-ghost {
+      min-height: 44px;
+      padding: 8px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-stone);
+      border-radius: 8px;
+      color: var(--text-ink);
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .btn-ghost:hover {
+      background: #EAE3D5;
+    }
+
+    .btn-primary {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 18px;
+      background: var(--navy);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-hover);
+    }
+
+    .lock-error {
+      color: var(--danger);
+      font-size: 0.9rem;
+      margin-top: 10px;
+      min-height: 1.4em;
+    }
+
+    .lock-footnote {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-stone);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* 主閱讀容器 */
+    #app-content[hidden] {
+      display: none !important;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-stone);
+      padding: 10px 16px;
+    }
+
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.98rem;
+    }
+
+    .topbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-stone);
+      border-radius: 8px;
+      padding: 2px;
+    }
+
+    .segmented button {
+      min-height: 36px;
+      padding: 4px 10px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .segmented button.active {
+      background: var(--bg-card);
+      color: var(--navy);
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .top-select {
+      min-height: 38px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-stone);
+      background: var(--bg-card);
+      color: var(--text-ink);
+      font-size: 0.88rem;
+      max-width: 190px;
+    }
+
+    .btn-toolbar {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-stone);
+      background: var(--bg-card);
+      color: var(--text-ink);
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+
+    .btn-toolbar:hover {
+      background: var(--bg-subtle);
+    }
+
+    /* 版面配置：桌面雙欄（Sticky 目錄 + 文章） */
+    .layout-shell {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+    }
+
+    .layout-shell.wide-mode {
+      --content-max-width: 1020px;
+    }
+
+    .sidebar-toc {
+      display: none;
+      width: 230px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sidebar-toc-title {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-stone);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc-list li {
+      margin-bottom: 4px;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      border-left: 3px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .toc-link:hover {
+      background: var(--bg-subtle);
+      color: var(--navy);
+    }
+
+    .toc-link.active {
+      background: var(--bg-navy-soft);
+      color: var(--navy);
+      font-weight: 700;
+      border-left-color: var(--navy);
+    }
+
+    .main-column {
+      flex: 1;
+      min-width: 0;
+      max-width: var(--content-max-width);
+      margin: 0 auto;
+    }
+
+    /* 檔案文章卡片與區塊 */
+    .doc-header {
+      background: var(--bg-card);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-lg);
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+
+    .doc-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .doc-date-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .doc-title {
+      font-size: 1.85rem;
+      margin-bottom: 16px;
+      letter-spacing: 0.01em;
+    }
+
+    /* 工作站現況與不直連提醒橫幅 */
+    .workstation-banner {
+      background: var(--bg-amber);
+      border: 1px solid var(--amber-border);
+      border-left: 5px solid var(--amber);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .banner-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 10px;
+    }
+
+    .status-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .status-pill {
+      background: #FFFFFF;
+      border: 1px solid var(--border-stone);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .status-pill strong {
+      color: var(--navy);
+      font-size: 0.92rem;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      width: fit-content;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .pill-ready {
+      background: var(--bg-pine-soft);
+      color: var(--pine);
+    }
+
+    .pill-standby {
+      background: var(--bg-subtle);
+      color: var(--amber);
+    }
+
+    .dot-online {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2E7D32;
+      display: inline-block;
+    }
+
+    .dot-sealed {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+      display: inline-block;
+    }
+
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-heading {
+      font-size: 1.4rem;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--bg-subtle);
+      margin-bottom: 18px;
+    }
+
+    .sub-heading {
+      font-size: 1.15rem;
+      color: var(--pine);
+      margin-top: 24px;
+      margin-bottom: 12px;
+    }
+
+    .callout-box {
+      background: var(--bg-navy-soft);
+      border: 1px solid #C9DAE4;
+      border-left: 4px solid var(--navy);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .callout-warn {
+      background: var(--bg-amber);
+      border: 1px solid var(--amber-border);
+      border-left: 4px solid var(--amber);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    /* 表格與手機橫向滾動容器 */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      margin: 16px 0;
+      background: #FFFFFF;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 0.94rem;
+    }
+
+    thead th {
+      background: var(--bg-subtle);
+      color: var(--navy);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 2px solid var(--border-strong);
+      white-space: nowrap;
+    }
+
+    thead th.num-col,
+    tbody td.num-col {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-stone);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #FCFBF8;
+    }
+
+    tbody tr.total-row {
+      background: var(--bg-navy-soft);
+      font-weight: 600;
+    }
+
+    tbody tr.hidden-row {
+      display: none;
+    }
+
+    .table-scroll-hint {
+      display: none;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    /* 照片藝廊 */
+    .gallery-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 18px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-stone);
+      background: var(--bg-subtle);
+      color: var(--text-ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      background: #EAE2D3;
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .gallery-group-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin: 20px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--pine);
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .photo-card {
+      background: #FFFEFC;
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .photo-card[hidden] {
+      display: none !important;
+    }
+
+    .photo-thumb-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: none;
+      background: #E9E4DA;
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .photo-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .photo-thumb-btn:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-zoom-hint {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(31, 36, 33, 0.78);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .photo-body {
+      padding: 14px 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .photo-badge {
+      display: inline-block;
+      width: fit-content;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .badge-imported {
+      background: var(--bg-pine-soft);
+      color: var(--pine);
+      border: 1px solid #C2DCD0;
+    }
+
+    .badge-unimported {
+      background: var(--bg-amber);
+      color: var(--amber);
+      border: 1px solid var(--amber-border);
+    }
+
+    .photo-caption {
+      font-size: 0.91rem;
+      color: var(--text-ink);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* 總地圖互動篩選區 */
+    .mapping-toolbar {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin: 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 210px;
+      min-height: 42px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      font-size: 0.96rem;
+      color: var(--text-ink);
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--navy);
+      outline-offset: 1px;
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .chip-btn {
+      min-height: 32px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-size: 0.83rem;
+    }
+
+    .chip-btn:hover {
+      background: var(--bg-navy-soft);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .match-status {
+      font-size: 0.86rem;
+      color: var(--pine);
+      font-weight: 600;
+    }
+
+    .mapping-gentle-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 4px 0 0;
+    }
+
+    .btn-copy-path {
+      margin-top: 8px;
+      min-height: 34px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-copy-path:hover {
+      background: var(--bg-navy-soft);
+    }
+
+    .btn-copy-path.copied {
+      background: var(--bg-pine-soft);
+      color: var(--pine);
+      border-color: #9CC7B4;
+    }
+
+    .empty-filter-msg {
+      padding: 18px;
+      text-align: center;
+      color: var(--text-muted);
+      background: #FCFBF8;
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      margin: 12px 0;
+    }
+
+    .empty-filter-msg[hidden] {
+      display: none !important;
+    }
+
+    /* 回覆整理小幫手 */
+    .reply-helper {
+      margin-top: 22px;
+      background: #FCFAF5;
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .reply-helper-title {
+      font-family: var(--font-serif);
+      font-size: 1.06rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .reply-helper-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .reply-grid {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .reply-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border-stone);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+
+    .reply-item label.item-title {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .radio-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    .radio-options label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .reply-note-input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border-stone);
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      background: #FFFDF9;
+    }
+
+    .reply-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-generate {
+      min-height: 42px;
+      padding: 8px 18px;
+      border-radius: 8px;
+      border: none;
+      background: var(--pine);
+      color: #FFFFFF;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .btn-generate:hover {
+      background: #1D4738;
+    }
+
+    .reply-preview-box {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .copy-feedback {
+      font-size: 0.88rem;
+      color: var(--pine);
+      font-weight: 600;
+    }
+
+    /* 燈箱 */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(18, 22, 20, 0.9);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox[hidden] {
+      display: none !important;
+    }
+
+    .lightbox-inner {
+      max-width: 1060px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-bar {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #F3EFE6;
+      font-size: 0.92rem;
+    }
+
+    .lightbox-img-wrap {
+      max-height: 74vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .lightbox-img-wrap img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 8px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      color: #FAF8F4;
+      text-align: center;
+      font-size: 0.96rem;
+      max-width: 780px;
+    }
+
+    .lightbox-nav {
+      display: flex;
+      gap: 12px;
+    }
+
+    .lightbox-btn {
+      min-height: 40px;
+      padding: 6px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+    }
+
+    .lightbox-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .doc-footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      padding: 18px 12px 0;
+    }
+
+    @media (min-width: 1120px) {
+      .sidebar-toc {
+        display: block;
+      }
+      .mobile-jump-wrap {
+        display: none;
+      }
+    }
+
+    @media (max-width: 1119px) {
+      .layout-shell {
+        display: block;
+      }
+      .main-column {
+        width: 100%;
+        max-width: var(--content-max-width);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .layout-shell {
+        padding: 16px 12px 48px;
+      }
+      .main-column {
+        max-width: 100%;
+      }
+      .doc-header,
+      .section-card,
+      .workstation-banner {
+        padding: 18px 14px;
+        max-width: 100%;
+      }
+      .doc-title {
+        font-size: 1.42rem;
+      }
+      .status-pills,
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+      .search-input {
+        min-width: 0;
+        width: 100%;
+      }
+      .top-select {
+        max-width: 100%;
+      }
+      .table-scroll-hint {
+        display: block;
+      }
+      .width-toggle-wrap {
+        display: none;
+      }
+      .topbar-brand span.brand-sub {
+        display: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .lock-screen,
+      .topbar,
+      .sidebar-toc,
+      .gallery-tabs,
+      .photo-zoom-hint,
+      .mapping-toolbar,
+      .btn-copy-path,
+      .reply-helper,
+      .lightbox,
+      .table-scroll-hint {
+        display: none !important;
+      }
+      .layout-shell {
+        display: block;
+        padding: 0;
+      }
+      .main-column {
+        max-width: 100%;
+      }
+      .doc-header,
+      .section-card,
+      .workstation-banner {
+        box-shadow: none;
+        border-color: #CCCCCC;
+        break-inside: avoid-page;
+      }
+      .photo-card[hidden],
+      .mapping-view-block[hidden],
+      tbody tr.hidden-row {
+        display: block !important;
+      }
+      tbody tr.hidden-row {
+        display: table-row !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 第一層：簡易密碼保護門頁（保護網頁本身內容不被隨意路人瀏覽） -->
+  <main id="lock-screen" class="lock-screen" aria-label="密碼保護驗證">
+    <div class="lock-card">
+      <span class="lock-badge">專屬閱讀頁｜防公開瀏覽保護</span>
+      <h1 class="lock-title">鄭中人老師工作進度與生涯檔案總地圖</h1>
+      <p class="lock-desc">
+        本頁僅供鄭老師與專案整理窗口核閱進度與檔案位置，請輸入約定好的簡易閱讀密碼以開啟內容。
+      </p>
+      <form id="unlock-form" autocomplete="off">
+        <label class="lock-field-label" for="passcode-input">請輸入閱讀密碼</label>
+        <div class="lock-input-group">
+          <input
+            id="passcode-input"
+            class="lock-input"
+            type="password"
+            placeholder="請輸入密碼"
+            required
+            autofocus
+          >
+          <button id="toggle-pass-btn" class="btn-ghost" type="button" aria-label="顯示或隱藏密碼">顯示</button>
+        </div>
+        <button class="btn-primary" type="submit">開啟進度簡報</button>
+        <div id="lock-error" class="lock-error" role="alert" aria-live="polite"></div>
+      </form>
+      <p class="lock-footnote">
+        說明：本網頁僅呈現目錄位置與整理進度，不會連接任何實體硬碟，亦不包含個人隱私、家庭生活、郵件或客戶機密內容。
+      </p>
+    </div>
+  </main>
+
+  <!-- 第二層：解鎖後之主閱讀網頁 -->
+  <div id="app-content" hidden>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-brand">
+          <span>鄭中人老師生涯檔案總地圖</span>
+          <span class="brand-sub" style="font-weight:400; color: var(--text-muted); font-size:0.86rem;">｜進度簡報（2026-12-07）</span>
+        </div>
+        <div class="topbar-controls">
+          <div class="mobile-jump-wrap">
+            <select id="mobile-toc-select" class="top-select" aria-label="快速跳至章節">
+              <option value="#sec-top">快速跳轉章節…</option>
+              <option value="#sec-banner">工作站連線與預覽說明</option>
+              <option value="#sec-1">一、原件零改動與隱私隔離</option>
+              <option value="#sec-2">二、盤點成果與實體照片</option>
+              <option value="#sec-3">三、生涯檔案總地圖</option>
+              <option value="#sec-4">四、移交後日常使用方式</option>
+              <option value="#sec-5">五、請老師確認事項與下一步</option>
+            </select>
+          </div>
+          <div class="segmented" role="group" aria-label="調整閱讀字體大小">
+            <button type="button" class="font-size-btn active" data-size="16px">標準字</button>
+            <button type="button" class="font-size-btn" data-size="18.5px">放大</button>
+            <button type="button" class="font-size-btn" data-size="21px">特大</button>
+          </div>
+          <div class="segmented width-toggle-wrap" role="group" aria-label="調整版面寬度">
+            <button type="button" id="width-std-btn" class="active">標準欄寬</button>
+            <button type="button" id="width-wide-btn">寬版閱讀</button>
+          </div>
+          <button type="button" id="print-btn" class="btn-toolbar">列印／存 PDF</button>
+          <button type="button" id="relock-btn" class="btn-toolbar">鎖定頁面</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="layout-shell" class="layout-shell">
+      <!-- 桌面左側固定章節目錄 -->
+      <aside class="sidebar-toc" aria-label="章節導覽">
+        <div class="sidebar-toc-title">簡報章節目錄</div>
+        <ul class="toc-list">
+          <li><a class="toc-link active" href="#sec-top">開場與交付總範圍</a></li>
+          <li><a class="toc-link" href="#sec-banner">工作站現況說明</a></li>
+          <li><a class="toc-link" href="#sec-1">一、原件保全與隱私隔離</a></li>
+          <li><a class="toc-link" href="#sec-2">二、優先盤點成果與照片</a></li>
+          <li><a class="toc-link" href="#sec-3">三、生涯檔案總地圖</a></li>
+          <li><a class="toc-link" href="#sec-4">四、移交後日常使用方式</a></li>
+          <li><a class="toc-link" href="#sec-5">五、請老師確認與下一步</a></li>
+        </ul>
+      </aside>
+
+      <main class="main-column">
+        <!-- 標題與開場白 -->
+        <section id="sec-top" class="doc-header">
+          <div class="doc-meta-row">
+            <span class="doc-date-pill">2026 年 12 月 7 日</span>
+            <span>階段工作進度簡報與檔案導覽</span>
+          </div>
+          <h1 class="doc-title">鄭中人老師工作進度與生涯檔案總地圖</h1>
+
+          <p>鄭老師您好。</p>
+          <p>
+            本次您交付的全部硬體資料，是一號、二號、三號這三台設備，再加上下方附圖中其餘尚未導入的多項儲存媒介。後者包括光碟片與光碟收納冊、一顆 3.5 吋裸裝硬碟、外接光碟機、銀色外接裝置與收納包等。以上合起來，才是老師這次交付的全部範圍。
+          </p>
+          <p>
+            本階段優先導入的，是一號、二號、三號這三台設備。其餘媒介目前都原封不動、妥善收存，尚未導入。我們已將這三台設備上的工作資料整理成初步總地圖，可以按年代回看學術與業界兩條脈絡，也可以按主題找到原件所在的位置。
+          </p>
+          <p style="margin-bottom: 0;">
+            我們希望為您打造一間清楚標示位置、像資深文書助理整理好的專屬生涯檔案室。往後要找一份講義、一篇手稿或一份演講資料，從總目錄點選條目，就能知道它在哪台已導入的設備、哪個資料夾。
+          </p>
+        </section>
+
+        <!-- 醒目工作站現況與不直連檔案聲明 -->
+        <section id="sec-banner" class="workstation-banner" aria-label="閱讀前重要說明與工作站狀態">
+          <div class="banner-title">閱讀前說明：本網頁為進度與目錄預覽，不會直接連接您的實體硬碟檔案</div>
+          <p style="margin-bottom: 8px;">
+            本次提供的網頁與總地圖僅供老師線上瀏覽進度與查對檔案位置，點選內容並不會直接開啟您硬碟或筆電中的原始檔案。目前的整理工作站設在我方這邊的 Mac 電腦上，<strong>一號硬碟（標籤 <code class="inline-tag">1</code>）、二號硬碟（標籤 <code class="inline-tag">M02</code>）與三號 HP 舊筆電（標籤 <code class="inline-tag">03</code>）目前均已同時連接待命</strong>。只要老師核閱後提出指示（無論是想進一步查閱特定資料夾，或決定加載附圖中可讀取的光碟片等媒介），我方這邊馬上都可以立即連線作業處理。
+          </p>
+          <div class="status-pills">
+            <div class="status-pill">
+              <strong>一號硬碟（標籤 1）</strong>
+              <span class="pill-badge pill-ready"><span class="dot-online"></span> 已連線工作站・待命中</span>
+            </div>
+            <div class="status-pill">
+              <strong>二號硬碟（標籤 M02）</strong>
+              <span class="pill-badge pill-ready"><span class="dot-online"></span> 已連線工作站・待命中</span>
+            </div>
+            <div class="status-pill">
+              <strong>三號 HP 舊筆電（標籤 03）</strong>
+              <span class="pill-badge pill-ready"><span class="dot-online"></span> 已連線工作站・待命中</span>
+            </div>
+            <div class="status-pill">
+              <strong>其餘光碟・裸碟・收納包</strong>
+              <span class="pill-badge pill-standby"><span class="dot-sealed"></span> 原封收存・尚未導入</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 一、原件零改動，隱私與機密完全隔離 -->
+        <section id="sec-1" class="section-card">
+          <h2 class="section-heading">一、原件零改動，隱私與機密完全隔離</h2>
+          <p>
+            盤點全程採「只看不改」的原件保全方式。本階段優先導入的一號、二號、三號設備，以及尚未導入的其餘儲存媒介，都維持交付時的原貌。已讀取的設備上，任何檔案都未移動、改名、刪除或寫入。尚未導入的媒介則原封不動、妥善收存，本階段並未連接讀取。
+          </p>
+          <p>建立這三台設備的工作檢索目錄時，以下資料已自動跳過並隔離，完全排除於工作檢索目錄與生涯摘要之外。</p>
+          <ul>
+            <li>家庭與個人生活資料（含相片、影音、稅務與證件）</li>
+            <li>歷年電子郵件備份</li>
+            <li>客戶個案資料與企業內部未公開文件</li>
+          </ul>
+        </section>
+
+        <!-- 二、本階段優先盤點成果與實體硬體清點 -->
+        <section id="sec-2" class="section-card">
+          <h2 class="section-heading">二、本階段優先盤點成果與實體硬體清點</h2>
+
+          <div class="table-scroll-hint">提示：左右滑動表格可檢視完整欄位。</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>設備與使用情況</th>
+                  <th class="num-col">盤點有效檔案</th>
+                  <th class="num-col">可檢索工作檔案</th>
+                  <th>資料涵蓋年代與重點</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>一號硬碟</strong>（照片藍色標籤 <code class="inline-tag">1</code>），WD Elements 1.0 TB 外接硬碟，已用 <strong>505.3 GB</strong></td>
+                  <td class="num-col"><strong>200,792 份</strong></td>
+                  <td class="num-col"><strong>55,740 份</strong></td>
+                  <td><strong>1993–2022 年</strong>。學術教學、專書手稿、群和智權實務與歷年電腦歸檔。</td>
+                </tr>
+                <tr>
+                  <td><strong>二號硬碟</strong>（照片藍色標籤 <code class="inline-tag">M02</code>）<strong>新增磁碟區</strong>，80.0 GB 外接硬碟，使用率 <strong>100%</strong>，已滿載</td>
+                  <td class="num-col"><strong>62,795 份</strong></td>
+                  <td class="num-col"><strong>38,662 份</strong></td>
+                  <td><strong>1993–2011 年</strong>。補齊 2007–2008 年印第安納大學訪問研究資料與早期工作電腦備份。</td>
+                </tr>
+                <tr>
+                  <td><strong>三號 HP 舊筆電</strong>（照片藍色標籤 <code class="inline-tag">03</code>），HP ENVY 13，2020 年購置。透過無線連線只讀盤點 D 槽與使用者工作區</td>
+                  <td class="num-col"><strong>1,391 份</strong><br><span style="font-size:0.84em; color:var(--text-muted);">（D 槽 606 份、使用者工作區 785 份）</span></td>
+                  <td class="num-col"><strong>826 份</strong></td>
+                  <td><strong>2020–2026 年</strong>近況資料。人工智慧法律研究、《契約社會》教學、公司治理與董事會資料。</td>
+                </tr>
+                <tr class="total-row">
+                  <td><strong>本階段優先導入之三台設備合計</strong></td>
+                  <td class="num-col"><strong>264,978 份</strong></td>
+                  <td class="num-col"><strong>95,228 份</strong></td>
+                  <td><strong>1993 至 2026 年</strong>，首末相距 <strong>33 年</strong>。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p style="font-size: 0.92rem; color: var(--text-muted);">
+            盤點數已略過系統雜訊。工作總目錄再篩除上述隔離資料，保留各台設備上的工作檔案位置。合計數只加總本階段優先導入的三台設備，尚未計入附圖中其餘未導入的儲存媒介。
+          </p>
+
+          <h3 class="sub-heading">本階段為何先讀取這三台設備</h3>
+          <p>
+            本階段之所以先挑選一號、二號、三號這三台設備讀取導入，單純是考量它們在目前環境下最便於連接與讀取。除此之外，我們只做了一項初步的主觀猜測：這三台較有可能收錄跨越較長時期的重要資料。
+          </p>
+          <p>
+            至於下方附圖中的光碟片等其餘媒介，雖然光碟片搭配外接光碟機日後<strong>相對容易讀取</strong>，但考量光碟內容往往較偏單一時期或特定分支主題、跨越的年份可能相對較短，因此本階段暫未先予導入。至於那一顆 3.5 吋裸裝硬碟，因為目前手邊<strong>沒有對應的桌機主機可以讀取那一顆硬碟</strong>，現階段暫時無法直接讀取。以上未導入的媒介，目前都原封不動、妥善收存。
+          </p>
+          <p>
+            實際讀取這三台設備的過程相當順利。目前整理到的資料涵蓋 <strong>1993 至 2026 年</strong>，首末相距 <strong>33 年</strong>，內容看來相當豐富，且具時間連貫性。不過，對於其餘尚未讀取的光碟片與硬碟，我們目前完全無從得知裡面是什麼內容。上面關於光碟內容偏單一時期的推斷，也只是我們個人的主觀猜測。我們不敢擅自認定，這三台設備已經涵蓋老師最重視的所有資料。
+          </p>
+          <div class="callout-box">
+            <strong>這件事完全由老師決定與指示：</strong>若老師看過這份總地圖後，覺得其餘尚未導入的光碟片或收納包內媒介中有需要補齊的檔案，只要老師一聲指示，我們隨時可以另外加載導入，並整併進這份總地圖；至於那一顆 3.5 吋裸裝硬碟，若老師評估裡面存有重要資料，日後我們再與老師另行討論外接設備或對應主機的讀取方式。
+          </div>
+
+          <h3 class="sub-heading">三號 HP 舊筆電適合定點使用</h3>
+          <div class="callout-warn">
+            依現場實測回報，這台三號 HP 舊筆電的電池最高約只能充到 <strong>7%</strong>，已難以拔掉電源當作隨身筆電使用。插著電源、連上 Wi-Fi 時，查閱資料夾與盤點檔案均可正常進行，適合轉作<strong>定點插電的歷史檔案站／備份工具</strong>。
+          </div>
+
+          <h3 class="sub-heading">實體照片：已導入的三台設備，以及尚未導入的媒介</h3>
+          <p>請老師用照片上的藍色貼紙對照上表。貼紙字樣與本報告的設備編號是同一套。點擊任一照片可放大檢視細節。</p>
+
+          <div class="gallery-tabs" role="tablist" aria-label="實體照片分類篩選">
+            <button type="button" class="filter-btn active" data-gallery-filter="all">全部顯示 (5)</button>
+            <button type="button" class="filter-btn" data-gallery-filter="imported">已優先導入：一～三號設備 (3)</button>
+            <button type="button" class="filter-btn" data-gallery-filter="unimported">尚未導入：光碟、裸碟與原背包 (2)</button>
+          </div>
+
+          <div id="gallery-group-imported">
+            <div class="gallery-group-title">本階段已優先導入之三台設備（對應盤點表一號、二號、三號）</div>
+            <div class="photo-grid">
+              <article class="photo-card" data-group="imported">
+                <button
+                  type="button"
+                  class="photo-thumb-btn"
+                  data-lightbox-index="0"
+                  aria-label="放大檢視一號硬碟照片"
+                >
+                  <img src="assets/01_media_wd_elements.jpg" alt="一號儲存媒介：WD Elements 1.0 TB 外接硬碟（藍色標籤 1）">
+                  <span class="photo-zoom-hint">點擊放大</span>
+                </button>
+                <div class="photo-body">
+                  <span class="photo-badge badge-imported">已優先導入・藍色標籤 1</span>
+                  <p class="photo-caption">這一台是一號硬碟。外殼上的藍色標籤寫著 <code class="inline-tag">1</code>，對應盤點表中的 WD Elements 1.0 TB 外接硬碟。</p>
+                </div>
+              </article>
+
+              <article class="photo-card" data-group="imported">
+                <button
+                  type="button"
+                  class="photo-thumb-btn"
+                  data-lightbox-index="1"
+                  aria-label="放大檢視二號硬碟照片"
+                >
+                  <img src="assets/02_media_vaio_80gb.jpg" alt="二號儲存媒介：80.0 GB 外接硬碟（藍色標籤 M02）">
+                  <span class="photo-zoom-hint">點擊放大</span>
+                </button>
+                <div class="photo-body">
+                  <span class="photo-badge badge-imported">已優先導入・藍色標籤 M02</span>
+                  <p class="photo-caption">這一台是二號硬碟。外殼上的藍色標籤寫著 <code class="inline-tag">M02</code>，對應盤點表中使用率已達 100%、容量 80.0 GB 的外接硬碟。</p>
+                </div>
+              </article>
+
+              <article class="photo-card" data-group="imported">
+                <button
+                  type="button"
+                  class="photo-thumb-btn"
+                  data-lightbox-index="2"
+                  aria-label="放大檢視三號 HP 舊筆電照片"
+                >
+                  <img src="assets/03_media_hp_envy.jpg" alt="三號儲存媒介：HP ENVY 13 舊筆電（藍色標籤 03）">
+                  <span class="photo-zoom-hint">點擊放大</span>
+                </button>
+                <div class="photo-body">
+                  <span class="photo-badge badge-imported">已優先導入・藍色標籤 03</span>
+                  <p class="photo-caption">這一台是三號 HP 舊筆電。機身上的藍色標籤寫著 <code class="inline-tag">03</code>，對應盤點表中的 HP ENVY 13。</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div id="gallery-group-unimported">
+            <div class="gallery-group-title">其餘尚未導入之實體儲存媒介與原交付後背包（目前原封不動、妥善收存）</div>
+            <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 12px;">
+              以下物品本階段都尚未讀取，目前原封不動、妥善收存。裡面的內容，我們目前無從得知。
+            </p>
+            <div class="photo-grid">
+              <article class="photo-card" data-group="unimported">
+                <button
+                  type="button"
+                  class="photo-thumb-btn"
+                  data-lightbox-index="3"
+                  aria-label="放大檢視尚未導入媒介特寫照片"
+                >
+                  <img src="assets/04_unimported_media_closeup.jpg" alt="其餘尚未導入之儲存媒介與周邊特寫：光碟片與光碟冊、3.5 吋裸裝硬碟、外接光碟機、銀色外接裝置與收納包">
+                  <span class="photo-zoom-hint">點擊放大</span>
+                </button>
+                <div class="photo-body">
+                  <span class="photo-badge badge-unimported">尚未導入・原封收存</span>
+                  <p class="photo-caption">這一張是其餘尚未導入的儲存媒介特寫，可以看到光碟片與光碟收納冊、一顆 3.5 吋裸裝硬碟、外接光碟機、銀色外接裝置，以及收納包。其中光碟片後續相對容易讀取；3.5 吋裸裝硬碟因目前沒有對應主機，暫時無法直接讀取。</p>
+                </div>
+              </article>
+
+              <article class="photo-card" data-group="unimported">
+                <button
+                  type="button"
+                  class="photo-thumb-btn"
+                  data-lightbox-index="4"
+                  aria-label="放大檢視原交付後背包與未導入媒介全景照片"
+                >
+                  <img src="assets/05_unimported_media_with_bag.jpg" alt="老師原交付之後背包與其餘尚未導入儲存媒介全景">
+                  <span class="photo-zoom-hint">點擊放大</span>
+                </button>
+                <div class="photo-body">
+                  <span class="photo-badge badge-unimported">尚未導入・交付全景</span>
+                  <p class="photo-caption">這一張是老師原交付的後背包，以及尚未導入儲存媒介的全景。這些物品加上一號、二號、三號，合起來才是本次交付的全部硬體資料。</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 三、生涯檔案總地圖 -->
+        <section id="sec-3" class="section-card">
+          <h2 class="section-heading">三、生涯檔案總地圖</h2>
+          <p>
+            以下總地圖只依據本階段已讀取的一號、二號、三號設備整理。附圖中尚未導入的光碟片、裸裝硬碟與其餘媒介，內容我們目前無從得知，因此沒有寫進這份地圖。若老師指示另行加載，我們會再把新讀到的資料整併進來。
+          </p>
+
+          <!-- 傳統 HTML 雙視圖 + 關鍵字搜尋 + 設備篩選工具列 -->
+          <div class="mapping-toolbar" aria-label="總地圖檢索與篩選工具">
+            <div class="search-row">
+              <input
+                id="map-search-input"
+                class="search-input"
+                type="search"
+                placeholder="輸入關鍵字篩選（例如：專利、AI、印第安納、緯穎、工總、契約社會）"
+                aria-label="輸入關鍵字篩選總地圖"
+              >
+              <button type="button" id="map-clear-btn" class="btn-ghost">清除篩選</button>
+            </div>
+
+            <div class="quick-chips">
+              <span>常用快查：</span>
+              <button type="button" class="chip-btn" data-keyword="專利">專利</button>
+              <button type="button" class="chip-btn" data-keyword="AI">AI</button>
+              <button type="button" class="chip-btn" data-keyword="印第安納">印第安納</button>
+              <button type="button" class="chip-btn" data-keyword="緯穎">緯穎</button>
+              <button type="button" class="chip-btn" data-keyword="工總">工總</button>
+              <button type="button" class="chip-btn" data-keyword="契約社會">契約社會</button>
+            </div>
+
+            <div class="filter-row">
+              <div class="filter-group" role="group" aria-label="依設備篩選">
+                <button type="button" class="filter-btn active" data-device-filter="all">全部設備</button>
+                <button type="button" class="filter-btn" data-device-filter="一號硬碟">一號硬碟 (標籤 1)</button>
+                <button type="button" class="filter-btn" data-device-filter="二號硬碟">二號硬碟 (標籤 M02)</button>
+                <button type="button" class="filter-btn" data-device-filter="三號 HP 舊筆電">三號 HP 舊筆電 (標籤 03)</button>
+              </div>
+
+              <div class="segmented" role="group" aria-label="總地圖視圖切換">
+                <button type="button" class="view-switch-btn active" data-view="both">雙表同時顯示</button>
+                <button type="button" class="view-switch-btn" data-view="era">只看年代雙軌</button>
+                <button type="button" class="view-switch-btn" data-view="topic">只看主題速查</button>
+              </div>
+            </div>
+
+            <div class="filter-row">
+              <span id="map-match-status" class="match-status">目前顯示：年代雙軌 6 筆、主題速查 7 筆</span>
+            </div>
+            <p class="mapping-gentle-note">
+              溫和提醒：此處為簡報目錄篩選示意，點選不會直接開啟硬碟原檔；若欲調閱原件，可按表格內的「複製位置」傳送給我們，即可於工作站為您調閱。
+            </p>
+          </div>
+
+          <!-- （一）依年代看生涯雙軌 -->
+          <div id="block-era" class="mapping-view-block">
+            <h3 class="sub-heading">（一）依年代看生涯雙軌</h3>
+            <p style="font-size: 0.93rem; color: var(--text-muted);">
+              表中的教授資格與到校年月已有履歷記載。其餘主題按資料夾、檔名與檔案日期提供尋找線索，整批備份的日期只用來辨識歸檔。最後兩段在 2020–2021 年重疊，便於對照換機前後留存的資料。
+            </p>
+            <div class="table-scroll-hint">提示：左右滑動表格可檢視完整欄位。</div>
+            <div class="table-wrap">
+              <table id="era-table">
+                <thead>
+                  <tr>
+                    <th>六個時期</th>
+                    <th>學術與教學</th>
+                    <th>業界實務與公司治理</th>
+                    <th>主要對應設備</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-devices="一號硬碟 二號硬碟">
+                    <td><strong>1993–1999</strong></td>
+                    <td>早期著作權、專利與商標研究，以及商法教學資料。世新法學院 1996 年（民國 85 年）的創院規劃與後續法學碩士在職專班籌設，亦有檔案可查。院長任期待與老師確認。</td>
+                    <td>生技與電子產業演講、中小企業專利授權與產業經濟文稿。</td>
+                    <td><strong>一號硬碟</strong>為主，二號硬碟可對照早期備份。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟 二號硬碟">
+                    <td><strong>2000–2005</strong></td>
+                    <td>2001 年 2 月（民國 90 年 2 月）通過教育部教授資格審查。世新法學院的公司法務組、專利管理人才學分班與系所建制資料。</td>
+                    <td>跨國專利授權、DVD 專利權利金協商及宏碁專利爭議研討。早期法務主管與顧問的服務期間待與老師確認。</td>
+                    <td><strong>一號硬碟</strong>為主，二號硬碟可對照同期工作檔。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟 二號硬碟">
+                    <td><strong>2006–2011</strong></td>
+                    <td>2007–2008 年（民國 96–97 年）印第安納大學訪問研究資料，確切身分與訪問起訖待與老師確認。2008–2009 年專書手稿與出版準備集中留存。2010 年 8 月（民國 99 年 8 月）轉任國立臺灣科技大學專利研究所專任教授，卸任年份待與老師確認。</td>
+                    <td>2011 年群和籌設與智權實務培訓、專利侵權分析及跨國專利爭議研究。</td>
+                    <td><strong>二號硬碟</strong>可查訪問研究，<strong>一號硬碟</strong>可查專書、台科大與群和。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟">
+                    <td><strong>2012–2016</strong></td>
+                    <td>2012 年留有台科大休假研究履歷。這段也有台灣專利制度研究，以及中科院、農委會與律師公會的專題演講資料。</td>
+                    <td>群和智權顧問業務、個資法與法令遵循、企業風險管理。2014 年簡歷記有科技公司董事、獨立董事及監察人職務，各屆起訖待與老師確認。</td>
+                    <td><strong>一號硬碟</strong>。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟 三號 HP 舊筆電">
+                    <td><strong>2017–2021</strong></td>
+                    <td>微軟與鴻海的跨國專利戰評析，以及電腦軟體著作權的修法意見。</td>
+                    <td>集團法務與公司治理資料日益集中，留有董監督導企業風險的講綱與換機前後的工作歸檔。</td>
+                    <td><strong>一號硬碟</strong>保存歷年歸檔，<strong>三號 HP 舊筆電</strong>接續 2020 年後的資料。</td>
+                  </tr>
+                  <tr data-devices="三號 HP 舊筆電">
+                    <td><strong>2020–2026</strong></td>
+                    <td>《契約社會》法理教學、2023 年台大電機系與中科院演講。另有 2024 年工總人工智慧著作權演講，以及歐盟《人工智慧法案》、台灣《人工智慧發展基本法草案》與著作權訴訟研究。</td>
+                    <td>董事會進修與公司治理資料持續累積，涵蓋董事會效能及環境、社會與公司治理（ESG）。現任職務的機構隸屬、職稱及就任時間待與老師確認。</td>
+                    <td><strong>三號 HP 舊筆電</strong>。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="era-empty-msg" class="empty-filter-msg" hidden>年代雙軌表中目前沒有符合篩選條件的列目，請按「清除篩選」重新查看。</div>
+          </div>
+
+          <!-- （二）依主題找檔案 -->
+          <div id="block-topic" class="mapping-view-block">
+            <h3 class="sub-heading">（二）依主題找檔案</h3>
+            <p style="font-size: 0.93rem; color: var(--text-muted);">
+              先選主題對照設備，再依表上的名稱逐層點開資料夾。斜線表示進入下一層，英文名稱照設備上的原樣列出。
+            </p>
+            <div class="table-scroll-hint">提示：左右滑動表格可檢視完整欄位。</div>
+            <div class="table-wrap">
+              <table id="topic-table">
+                <thead>
+                  <tr>
+                    <th>我想找什麼</th>
+                    <th>在哪台設備</th>
+                    <th>資料夾路徑（位置指引）</th>
+                    <th>代表檔案或內容</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-devices="一號硬碟 二號硬碟">
+                    <td><strong>專書手稿與出版教材</strong></td>
+                    <td>一號硬碟、二號硬碟</td>
+                    <td>
+                      一號的 <code class="inline-tag">mybook/專利法逐條釋義2009</code>、<code class="inline-tag">mybook/專利法理論</code>。二號的 <code class="inline-tag">中人/newbook</code>。
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【專書手稿與出版教材】一號硬碟（標籤 1）：mybook/專利法逐條釋義2009、mybook/專利法理論；二號硬碟（標籤 M02）：中人/newbook">複製位置</button>
+                    </td>
+                    <td>《專利法逐條釋義》、《專利法理論》手稿。也可在一號的 <code class="inline-tag">mybook</code> 找到《智慧財產管理解碼》內文檔。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟">
+                    <td><strong>大學授課講義、大綱、試題與指導論文</strong></td>
+                    <td>一號硬碟</td>
+                    <td>
+                      開啟 <code class="inline-tag">法律教學</code>，再選 <code class="inline-tag">課程大綱</code>、<code class="inline-tag">專利法講義</code>、<code class="inline-tag">試題</code> 或 <code class="inline-tag">碩士論文</code>。
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【大學授課講義、大綱、試題與指導論文】一號硬碟（標籤 1）：法律教學/（課程大綱、專利法講義、試題、碩士論文）">複製位置</button>
+                    </td>
+                    <td>可查世新法學院與台科大專利所的教學線索。履歷另記有輔大專利商標法、交大網路法律與法學緒論，兼課起訖待與老師確認。</td>
+                  </tr>
+                  <tr data-devices="二號硬碟">
+                    <td><strong>2007–2008 年印第安納大學訪問研究</strong></td>
+                    <td>二號硬碟</td>
+                    <td>
+                      <code class="inline-tag">Indianna</code>、<code class="inline-tag">leaffer trademark</code>、<code class="inline-tag">Txt</code>
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【2007–2008 印第安納大學訪問研究】二號硬碟（標籤 M02）：Indianna、leaffer trademark、Txt">複製位置</button>
+                    </td>
+                    <td>網路服務業者的法律責任、商標法課程講義與商標識別性筆記。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟 三號 HP 舊筆電">
+                    <td><strong>智財實務、跨國專利授權與群和教材、合約範本</strong></td>
+                    <td>一號硬碟、三號 HP 舊筆電</td>
+                    <td>
+                      一號的 <code class="inline-tag">IPR/演講稿</code>、<code class="inline-tag">群和/訓練教材</code>、<code class="inline-tag">群和/Licensing agreements</code>（授權契約）。三號 HP 舊筆電 D 槽的 <code class="inline-tag">各種契約</code>。
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【智財實務、跨國專利授權與群和教材範本】一號硬碟（標籤 1）：IPR/演講稿、群和/訓練教材、群和/Licensing agreements；三號 HP 舊筆電（標籤 03）：D 槽/各種契約">複製位置</button>
+                    </td>
+                    <td>DVD 專利權利金協商、宏碁專利爭議演講、群和訓練教材，以及授權與保密契約範本。</td>
+                  </tr>
+                  <tr data-devices="一號硬碟 三號 HP 舊筆電">
+                    <td><strong>上市櫃公司治理、獨董與董事會研習、ESG 與風險管理</strong></td>
+                    <td>一號硬碟、三號 HP 舊筆電</td>
+                    <td>
+                      一號的 <code class="inline-tag">歷年檔案/#下載/獨董</code>、<code class="inline-tag">風險管理</code>。三號 HP 舊筆電 D 槽的 <code class="inline-tag">獨董</code>。
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【上市櫃公司治理、獨董與風險管理】一號硬碟（標籤 1）：歷年檔案/#下載/獨董、風險管理；三號 HP 舊筆電（標籤 03）：D 槽/獨董">複製位置</button>
+                    </td>
+                    <td>2014 年簡歷記有緯創、新應材的獨董，景碩、嘉澤的董事，以及華碩、宇瞻的監察人。另有緯穎治理線索、啟碁公司治理講綱，以及董事會效能、ESG 與企業風險督導研習資料。緯穎的確切職稱及各公司完整任期待與老師確認。</td>
+                  </tr>
+                  <tr data-devices="三號 HP 舊筆電">
+                    <td><strong>2021–2024 年《契約社會》教學與台大、中科院演講</strong></td>
+                    <td>三號 HP 舊筆電</td>
+                    <td>
+                      D 槽的 <code class="inline-tag">契約社會</code>、<code class="inline-tag">訓練教材</code>
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【2021–2024 契約社會教學與演講】三號 HP 舊筆電（標籤 03）：D 槽/契約社會、D 槽/訓練教材">複製位置</button>
+                    </td>
+                    <td>洛克的財產權理論、社會契約及契約類型講義。2023 年的台大電機系演講、中科院演講投影片也在這台筆電。</td>
+                  </tr>
+                  <tr data-devices="三號 HP 舊筆電">
+                    <td><strong>2024–2025 年人工智慧（AI）法律、著作權訴訟與國際法制</strong></td>
+                    <td>三號 HP 舊筆電</td>
+                    <td>
+                      D 槽的 <code class="inline-tag">人工智慧法律</code>。使用者工作區的 <code class="inline-tag">Downloads</code> 和 <code class="inline-tag">OneDrive</code> 也有相關資料。
+                      <br>
+                      <button type="button" class="btn-copy-path" data-copy="【2024–2025 AI 法律與著作權訴訟】三號 HP 舊筆電（標籤 03）：D 槽/人工智慧法律、D 槽/AI著作權訴訟.docx、使用者工作區 Downloads 與 OneDrive">複製位置</button>
+                    </td>
+                    <td>工總〈AI 聊天機器人著作侵權案例初探〉、〈AI 與開源時代—企業與法律風險解析〉、D 槽的 <code class="inline-tag">AI著作權訴訟.docx</code>，以及歐盟與台灣人工智慧法制研究。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="topic-empty-msg" class="empty-filter-msg" hidden>主題速查表中目前沒有符合篩選條件的列目，請按「清除篩選」重新查看。</div>
+          </div>
+        </section>
+
+        <!-- 四、移交後，平常怎麼使用 -->
+        <section id="sec-4" class="section-card">
+          <h2 class="section-heading">四、移交後，平常怎麼使用</h2>
+          <ol>
+            <li>
+              <strong>將總目錄與查詢工具複製到您常用的工作電腦。</strong>
+              總目錄像圖書館的檢索卡片，只列工作檔案的名稱與位置，體積輕巧。交接時會在您的工作空間確認開啟方式，省去繁瑣安裝，也不必先把幾百 GB 的原檔搬到常用電腦。
+            </li>
+            <li>
+              <strong>平常不插硬碟也能先找位置。</strong>
+              在總目錄或查詢工具輸入書名、課名或主題關鍵字，就能知道檔案在哪台設備、要打開哪個資料夾。
+            </li>
+            <li>
+              <strong>需要看原檔時，再接上對應設備。</strong>
+              <ul style="margin-top: 8px;">
+                <li><strong>查閱 1993–2022 年的硬碟資料</strong>，照總目錄指示，將對應的外接硬碟用 USB 線接到您的常用電腦，再到指定資料夾點開原檔。</li>
+                <li><strong>查閱 2020–2026 年的筆電資料</strong>，讓三號 HP 舊筆電插電開機，並讓兩台電腦連上家裡或辦公室同一個 Wi-Fi。從您常用的電腦打開事先設定好的共用資料夾，即可查閱原檔。</li>
+              </ul>
+            </li>
+          </ol>
+
+          <div class="callout-warn" style="margin-bottom: 0;">
+            <strong>硬體使用與備份提醒：</strong>考量三號 HP 舊筆電的電池上限約為 <strong>7%</strong>，建議把它固定插電，作為備份與無線檔案站。二號硬碟容量為 80 GB，年代較早、使用率已達 <strong>100%</strong>。等您確認整理方向後，建議另行安排一份安全備份，以防硬碟老化損壞時遺失原件。
+          </div>
+        </section>
+
+        <!-- 五、請老師確認的事項與下一步 -->
+        <section id="sec-5" class="section-card">
+          <h2 class="section-heading">五、請老師確認的事項與下一步</h2>
+          <p>想先請您看看下面三件事。</p>
+          <ol>
+            <li>這套總地圖和分類方式是否直覺？您平常最常找的資料，能否依照表上的指引順利定位？</li>
+            <li>請老師確認：先以一號、二號、三號設備整理出這份總地圖的方向，以及日後以 USB 接一號與二號兩顆外接硬碟、以 Wi-Fi 查閱三號 HP 舊筆電，這樣的使用方式是否合適？</li>
+            <li>請老師檢視目前這份 33 年總地圖後，決定是否需要將附圖中其餘尚未導入的光碟片或收納包內媒介（光碟片相對容易讀取）另行加載導入；至於 3.5 吋裸裝硬碟因目前手邊沒有對應主機，若有需要讀取可再另行討論處理方式。我們靜候老師指示。</li>
+          </ol>
+
+          <h3 class="sub-heading">四項生涯細節待與老師確認</h3>
+          <p>您可以口頭說明，或在下列各項旁簡單註記。</p>
+          <ol>
+            <li><strong>學界任期。</strong> 世新大學法學院院長與國立臺灣科技大學專利研究所專任教授的確切起訖年份。履歷記有 2010 年 8 月到台科大任教，卸任年份仍待核對。</li>
+            <li><strong>早期企業法務與顧問經歷。</strong> 擔任台積電、宏碁法務主管，以及華碩、明碁、茂矽法律顧問的大致服務年份。</li>
+            <li><strong>2020 年後的任職關係。</strong> 艾科微電子／艾科半導體相關資料與現任上市電腦公司法務主管職務的關係，以及實際任職機構、正式職稱與就任時間。</li>
+            <li><strong>上市櫃公司治理職務。</strong> 歷任各公司董事、獨立董事或監察人的具體職稱，以及每一屆的完整任期起訖。</li>
+          </ol>
+
+          <h3 class="sub-heading">確認方向後的安排</h3>
+          <p>
+            待您確認這份圖文說明的方向，以及是否需要將其餘尚未導入的媒介另行加載之後，接下來，我們會依您最重視的主題，逐份精讀您同意查閱的工作文件，再把核對過的內容彙整進總地圖；如有任何需要透過工作站代為調閱或列印的文件，我們也會立刻配合處理。
+          </p>
+
+          <!-- 選用的瀏覽器端回覆整理小幫手 -->
+          <div class="reply-helper">
+            <div class="reply-helper-title">老師回覆意見快速整理小幫手（選用）</div>
+            <p class="reply-helper-desc">
+              所有勾選與輸入都只暫存在您眼前的畫面中、不會傳送出去。點選後按「產生回覆文字並複製」，即可直接貼到 LINE 或 Email 回覆我們。
+            </p>
+            <div class="reply-grid">
+              <div class="reply-item">
+                <label class="item-title">1. 總地圖分類與位置指引是否直覺好找？</label>
+                <div class="radio-options">
+                  <label><input type="radio" name="q1" value="清楚好找，方向沒問題"> 清楚好找，方向沒問題</label>
+                  <label><input type="radio" name="q1" value="大方向可以，部分分類想調整"> 大方向可以，部分分類想調整</label>
+                </div>
+                <input id="q1-note" class="reply-note-input" type="text" placeholder="補充說明（選填，例如想調整哪一類或想先找哪一份資料）">
+              </div>
+
+              <div class="reply-item">
+                <label class="item-title">2. 先以一～三號設備建置總地圖，以及日後「USB 硬碟＋Wi-Fi 筆電」工作方式是否合適？</label>
+                <div class="radio-options">
+                  <label><input type="radio" name="q2" value="可以接受，照這個方向進行"> 可以接受，照這個方向進行</label>
+                  <label><input type="radio" name="q2" value="希望改採其他搭配方式"> 希望改採其他搭配方式</label>
+                </div>
+                <input id="q2-note" class="reply-note-input" type="text" placeholder="補充說明（選填）">
+              </div>
+
+              <div class="reply-item">
+                <label class="item-title">3. 附圖中尚未導入的光碟片與其餘媒介，後續是否需要另行加載？（註：光碟片相對容易讀取；3.5 吋裸裝硬碟目前無對應主機，暫無法直接讀取）</label>
+                <div class="radio-options">
+                  <label><input type="radio" name="q3" value="暫時不用，先以目前三台為主"> 暫時不用，先以目前三台為主</label>
+                  <label><input type="radio" name="q3" value="希望先加載光碟片（或收納包內媒介）"> 希望先加載光碟片（或收納包內媒介）</label>
+                  <label><input type="radio" name="q3" value="3.5 吋裸裝硬碟也有重要資料，後續再討論讀取方式"> 3.5 吋裸裝硬碟也有重要資料，後續再討論讀取方式</label>
+                  <label><input type="radio" name="q3" value="見面或電話時再一起討論"> 見面或電話時再一起討論</label>
+                </div>
+                <input id="q3-note" class="reply-note-input" type="text" placeholder="如有指定要優先讀的光碟片，可簡短註記於此（選填）">
+              </div>
+
+              <div class="reply-item">
+                <label class="item-title" for="q4-note">4. 四項生涯細節補充註記（選填，亦可口頭告知）</label>
+                <input id="q4-note" class="reply-note-input" type="text" placeholder="例如：世新院長／台科大卸任年份、早期企業年份、現職關係或董監任期">
+              </div>
+            </div>
+
+            <div class="reply-actions">
+              <button type="button" id="generate-reply-btn" class="btn-generate">產生回覆文字並複製</button>
+              <span id="reply-copy-feedback" class="copy-feedback" aria-live="polite"></span>
+            </div>
+            <textarea id="reply-output" class="reply-preview-box" readonly placeholder="按下上方按鈕後，這裡會產生整理好的回覆文字，方便直接貼給我們。"></textarea>
+          </div>
+
+          <p style="margin-top: 22px; margin-bottom: 0; font-weight: 600; color: var(--navy);">謝謝老師撥空核閱。</p>
+        </section>
+
+        <footer class="doc-footer">
+          鄭中人老師工作進度與生涯檔案總地圖｜僅供進度預覽與目錄核對，不直接連接原始硬碟檔案
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- 圖片高清放大燈箱 -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="放大檢視實體設備照片">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightbox-counter">1 / 5</span>
+        <button type="button" id="lightbox-close-btn" class="lightbox-btn">關閉 (Esc)</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+      <div class="lightbox-nav">
+        <button type="button" id="lightbox-prev-btn" class="lightbox-btn">← 上一張</button>
+        <button type="button" id="lightbox-next-btn" class="lightbox-btn">下一張 →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /*
+     * ============================================================================
+     * 簡易閱讀密碼設定說明（給維護者參考）
+     * ============================================================================
+     * 預設密碼已預先雜湊為 SHA-256 存入下方 PASS_SHA256，原始碼內不保留明文密碼。
+     * 若日後需要更換密碼，請在 Mac 終端機執行下面這行指令，將輸出的一串英數貼回 PASS_SHA256：
+     *
+     *   printf '%s' '您的新密碼' | shasum -a 256
+     *
+     * 本頁內建純 JavaScript SHA-256 運算，無論在 GitHub Pages 網址或本機雙擊開啟都能運作。
+     * ============================================================================
+     */
+    (function () {
+      "use strict";
+
+      var PASS_SHA256 = "3cdf6ef1aca2044c96818a90f57818a834ef9be32b1db1d55f3b66682c0072d9";
+      var SESSION_UNLOCK_KEY = "dr_cheng_progress_unlocked_v1";
+      var SESSION_FONT_KEY = "dr_cheng_progress_fontsize_v1";
+
+      // 純 JavaScript UTF-8 + SHA-256（相容 file:// 與 https://）
+      function sha256Hex(str) {
+        var utf8 = unescape(encodeURIComponent(str));
+        var bytes = [];
+        var i;
+        for (i = 0; i < utf8.length; i++) {
+          bytes.push(utf8.charCodeAt(i));
+        }
+
+        var bitLen = bytes.length * 8;
+        bytes.push(0x80);
+        while ((bytes.length % 64) !== 56) {
+          bytes.push(0x00);
+        }
+        var hiLen = Math.floor(bitLen / 0x100000000);
+        var loLen = bitLen >>> 0;
+        bytes.push((hiLen >>> 24) & 0xff, (hiLen >>> 16) & 0xff, (hiLen >>> 8) & 0xff, hiLen & 0xff);
+        bytes.push((loLen >>> 24) & 0xff, (loLen >>> 16) & 0xff, (loLen >>> 8) & 0xff, loLen & 0xff);
+
+        var K = [
+          0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+          0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+          0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+          0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+          0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+          0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+          0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+          0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+        ];
+
+        var H = [
+          0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+          0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19
+        ];
+
+        function rotr(x, n) {
+          return (x >>> n) | (x << (32 - n));
+        }
+
+        var w = new Array(64);
+        var offset, t, s0, s1, ch, maj, temp1, temp2, a, b, c, d, e, f, g, h;
+        for (offset = 0; offset < bytes.length; offset += 64) {
+          for (t = 0; t < 16; t++) {
+            var j = offset + t * 4;
+            w[t] = ((bytes[j] << 24) | (bytes[j + 1] << 16) | (bytes[j + 2] << 8) | bytes[j + 3]) >>> 0;
+          }
+          for (t = 16; t < 64; t++) {
+            s0 = (rotr(w[t - 15], 7) ^ rotr(w[t - 15], 18) ^ (w[t - 15] >>> 3)) >>> 0;
+            s1 = (rotr(w[t - 2], 17) ^ rotr(w[t - 2], 19) ^ (w[t - 2] >>> 10)) >>> 0;
+            w[t] = (w[t - 16] + s0 + w[t - 7] + s1) >>> 0;
+          }
+
+          a = H[0]; b = H[1]; c = H[2]; d = H[3];
+          e = H[4]; f = H[5]; g = H[6]; h = H[7];
+
+          for (t = 0; t < 64; t++) {
+            s1 = (rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25)) >>> 0;
+            ch = ((e & f) ^ ((~e) & g)) >>> 0;
+            temp1 = (h + s1 + ch + K[t] + w[t]) >>> 0;
+            s0 = (rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22)) >>> 0;
+            maj = ((a & b) ^ (a & c) ^ (b & c)) >>> 0;
+            temp2 = (s0 + maj) >>> 0;
+
+            h = g; g = f; f = e;
+            e = (d + temp1) >>> 0;
+            d = c; c = b; b = a;
+            a = (temp1 + temp2) >>> 0;
+          }
+
+          H[0] = (H[0] + a) >>> 0;
+          H[1] = (H[1] + b) >>> 0;
+          H[2] = (H[2] + c) >>> 0;
+          H[3] = (H[3] + d) >>> 0;
+          H[4] = (H[4] + e) >>> 0;
+          H[5] = (H[5] + f) >>> 0;
+          H[6] = (H[6] + g) >>> 0;
+          H[7] = (H[7] + h) >>> 0;
+        }
+
+        var hex = "";
+        for (i = 0; i < 8; i++) {
+          hex += ("00000000" + H[i].toString(16)).slice(-8);
+        }
+        return hex;
+      }
+
+      function safeSessionGet(key) {
+        try { return window.sessionStorage.getItem(key); } catch (err) { return null; }
+      }
+      function safeSessionSet(key, val) {
+        try { window.sessionStorage.setItem(key, val); } catch (err) {}
+      }
+      function safeSessionRemove(key) {
+        try { window.sessionStorage.removeItem(key); } catch (err) {}
+      }
+
+      function copyToClipboard(text, onDone) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () {
+            onDone(true);
+          }, function () {
+            fallbackCopy(text, onDone);
+          });
+        } else {
+          fallbackCopy(text, onDone);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        document.body.removeChild(ta);
+        onDone(ok);
+      }
+
+      // 1. 密碼門頁控制
+      var lockScreen = document.getElementById("lock-screen");
+      var appContent = document.getElementById("app-content");
+      var unlockForm = document.getElementById("unlock-form");
+      var passInput = document.getElementById("passcode-input");
+      var togglePassBtn = document.getElementById("toggle-pass-btn");
+      var lockError = document.getElementById("lock-error");
+      var relockBtn = document.getElementById("relock-btn");
+
+      function showUnlocked() {
+        lockScreen.hidden = true;
+        appContent.hidden = false;
+        lockError.textContent = "";
+      }
+
+      function showLocked() {
+        appContent.hidden = true;
+        lockScreen.hidden = false;
+        passInput.value = "";
+        lockError.textContent = "";
+        passInput.focus();
+      }
+
+      if (safeSessionGet(SESSION_UNLOCK_KEY) === "1") {
+        showUnlocked();
+      }
+
+      togglePassBtn.addEventListener("click", function () {
+        if (passInput.type === "password") {
+          passInput.type = "text";
+          togglePassBtn.textContent = "隱藏";
+        } else {
+          passInput.type = "password";
+          togglePassBtn.textContent = "顯示";
+        }
+      });
+
+      unlockForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var val = (passInput.value || "").trim();
+        if (!val) {
+          lockError.textContent = "請先輸入閱讀密碼。";
+          return;
+        }
+        if (sha256Hex(val) === PASS_SHA256) {
+          safeSessionSet(SESSION_UNLOCK_KEY, "1");
+          showUnlocked();
+          window.scrollTo(0, 0);
+        } else {
+          lockError.textContent = "密碼不正確，請重新確認後再輸入。";
+          passInput.select();
+        }
+      });
+
+      relockBtn.addEventListener("click", function () {
+        safeSessionRemove(SESSION_UNLOCK_KEY);
+        showLocked();
+      });
+
+      // 2. 字級切換、欄寬切換、列印與行動跳轉
+      var fontBtns = document.querySelectorAll(".font-size-btn");
+      function applyFontSize(size) {
+        document.documentElement.style.setProperty("--base-font-size", size);
+        fontBtns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-size") === size);
+        });
+        safeSessionSet(SESSION_FONT_KEY, size);
+      }
+
+      var savedFont = safeSessionGet(SESSION_FONT_KEY);
+      if (savedFont) {
+        applyFontSize(savedFont);
+      }
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyFontSize(btn.getAttribute("data-size"));
+        });
+      });
+
+      var layoutShell = document.getElementById("layout-shell");
+      var widthStdBtn = document.getElementById("width-std-btn");
+      var widthWideBtn = document.getElementById("width-wide-btn");
+      widthStdBtn.addEventListener("click", function () {
+        layoutShell.classList.remove("wide-mode");
+        widthStdBtn.classList.add("active");
+        widthWideBtn.classList.remove("active");
+      });
+      widthWideBtn.addEventListener("click", function () {
+        layoutShell.classList.add("wide-mode");
+        widthWideBtn.classList.add("active");
+        widthStdBtn.classList.remove("active");
+      });
+
+      document.getElementById("print-btn").addEventListener("click", function () {
+        window.print();
+      });
+
+      var mobileTocSelect = document.getElementById("mobile-toc-select");
+      mobileTocSelect.addEventListener("change", function () {
+        var targetId = mobileTocSelect.value;
+        var el = document.querySelector(targetId);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      // 桌面 Sticky 目錄捲動高亮
+      var tocLinks = document.querySelectorAll(".toc-link");
+      var sectionEls = [];
+      tocLinks.forEach(function (link) {
+        var target = document.querySelector(link.getAttribute("href"));
+        if (target) sectionEls.push({ link: link, el: target });
+      });
+
+      function updateActiveToc() {
+        var scrollPos = window.scrollY + 120;
+        var current = sectionEls[0];
+        for (var i = 0; i < sectionEls.length; i++) {
+          if (sectionEls[i].el.offsetTop <= scrollPos) {
+            current = sectionEls[i];
+          }
+        }
+        tocLinks.forEach(function (l) { l.classList.remove("active"); });
+        if (current) current.link.classList.add("active");
+      }
+      window.addEventListener("scroll", updateActiveToc, { passive: true });
+
+      // 3. 實體照片分頁篩選與 Lightbox 放大檢視
+      var galleryFilterBtns = document.querySelectorAll("[data-gallery-filter]");
+      var groupImported = document.getElementById("gallery-group-imported");
+      var groupUnimported = document.getElementById("gallery-group-unimported");
+
+      galleryFilterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mode = btn.getAttribute("data-gallery-filter");
+          galleryFilterBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          groupImported.hidden = (mode === "unimported");
+          groupUnimported.hidden = (mode === "imported");
+        });
+      });
+
+      var lightboxData = [
+        {
+          src: "assets/01_media_wd_elements.jpg",
+          caption: "一號硬碟：WD Elements 1.0 TB 外接硬碟（外殼藍色標籤 1，本階段已優先導入）"
+        },
+        {
+          src: "assets/02_media_vaio_80gb.jpg",
+          caption: "二號硬碟：80.0 GB 外接硬碟（外殼藍色標籤 M02，使用率 100%，本階段已優先導入）"
+        },
+        {
+          src: "assets/03_media_hp_envy.jpg",
+          caption: "三號 HP 舊筆電：HP ENVY 13（機身藍色標籤 03，本階段已優先導入）"
+        },
+        {
+          src: "assets/04_unimported_media_closeup.jpg",
+          caption: "其餘尚未導入之儲存媒介特寫：光碟片與光碟冊、3.5 吋裸裝硬碟、外接光碟機、銀色外接裝置與收納包"
+        },
+        {
+          src: "assets/05_unimported_media_with_bag.jpg",
+          caption: "老師原交付之後背包與其餘尚未導入儲存媒介全景"
+        }
+      ];
+
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightbox-img");
+      var lightboxCaption = document.getElementById("lightbox-caption");
+      var lightboxCounter = document.getElementById("lightbox-counter");
+      var currentLightboxIdx = 0;
+
+      function openLightbox(idx) {
+        currentLightboxIdx = (idx + lightboxData.length) % lightboxData.length;
+        var item = lightboxData[currentLightboxIdx];
+        lightboxImg.src = item.src;
+        lightboxImg.alt = item.caption;
+        lightboxCaption.textContent = item.caption;
+        lightboxCounter.textContent = (currentLightboxIdx + 1) + " / " + lightboxData.length;
+        lightbox.hidden = false;
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.hidden = true;
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll("[data-lightbox-index]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openLightbox(parseInt(btn.getAttribute("data-lightbox-index"), 10));
+        });
+      });
+
+      document.getElementById("lightbox-close-btn").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev-btn").addEventListener("click", function () {
+        openLightbox(currentLightboxIdx - 1);
+      });
+      document.getElementById("lightbox-next-btn").addEventListener("click", function () {
+        openLightbox(currentLightboxIdx + 1);
+      });
+
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (lightbox.hidden) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(currentLightboxIdx - 1);
+        if (e.key === "ArrowRight") openLightbox(currentLightboxIdx + 1);
+      });
+
+      // 4. 生涯檔案總地圖雙表互動篩選與複製路徑
+      var searchInput = document.getElementById("map-search-input");
+      var clearBtn = document.getElementById("map-clear-btn");
+      var quickChips = document.querySelectorAll(".chip-btn");
+      var deviceBtns = document.querySelectorAll("[data-device-filter]");
+      var viewBtns = document.querySelectorAll(".view-switch-btn");
+      var blockEra = document.getElementById("block-era");
+      var blockTopic = document.getElementById("block-topic");
+      var eraRows = document.querySelectorAll("#era-table tbody tr");
+      var topicRows = document.querySelectorAll("#topic-table tbody tr");
+      var eraEmptyMsg = document.getElementById("era-empty-msg");
+      var topicEmptyMsg = document.getElementById("topic-empty-msg");
+      var matchStatus = document.getElementById("map-match-status");
+
+      var activeDevice = "all";
+      var activeView = "both";
+
+      function applyMapFilters() {
+        var kw = (searchInput.value || "").trim().toLowerCase();
+        var eraCount = 0;
+        var topicCount = 0;
+
+        eraRows.forEach(function (row) {
+          var devs = row.getAttribute("data-devices") || "";
+          var txt = (row.textContent || "").toLowerCase();
+          var devMatch = (activeDevice === "all") || (devs.indexOf(activeDevice) !== -1);
+          var kwMatch = (!kw) || (txt.indexOf(kw) !== -1);
+          var show = devMatch && kwMatch;
+          row.classList.toggle("hidden-row", !show);
+          if (show) eraCount++;
+        });
+
+        topicRows.forEach(function (row) {
+          var devs = row.getAttribute("data-devices") || "";
+          var txt = (row.textContent || "").toLowerCase();
+          var devMatch = (activeDevice === "all") || (devs.indexOf(activeDevice) !== -1);
+          var kwMatch = (!kw) || (txt.indexOf(kw) !== -1);
+          var show = devMatch && kwMatch;
+          row.classList.toggle("hidden-row", !show);
+          if (show) topicCount++;
+        });
+
+        eraEmptyMsg.hidden = eraCount > 0;
+        topicEmptyMsg.hidden = topicCount > 0;
+
+        blockEra.hidden = (activeView === "topic");
+        blockTopic.hidden = (activeView === "era");
+
+        var parts = [];
+        if (activeView !== "topic") parts.push("年代雙軌 " + eraCount + " 筆");
+        if (activeView !== "era") parts.push("主題速查 " + topicCount + " 筆");
+        matchStatus.textContent = "目前顯示：" + parts.join("、");
+      }
+
+      searchInput.addEventListener("input", applyMapFilters);
+
+      quickChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          searchInput.value = chip.getAttribute("data-keyword");
+          applyMapFilters();
+        });
+      });
+
+      deviceBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeDevice = btn.getAttribute("data-device-filter");
+          deviceBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          applyMapFilters();
+        });
+      });
+
+      viewBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeView = btn.getAttribute("data-view");
+          viewBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          applyMapFilters();
+        });
+      });
+
+      clearBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeDevice = "all";
+        activeView = "both";
+        deviceBtns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-device-filter") === "all");
+        });
+        viewBtns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-view") === "both");
+        });
+        applyMapFilters();
+      });
+
+      document.querySelectorAll(".btn-copy-path").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy");
+          copyToClipboard(text, function (ok) {
+            var old = "複製位置";
+            btn.textContent = ok ? "已複製位置 ✓" : "請手動選取文字";
+            if (ok) btn.classList.add("copied");
+            setTimeout(function () {
+              btn.textContent = old;
+              btn.classList.remove("copied");
+            }, 1800);
+          });
+        });
+      });
+
+      // 5. 回覆文字產生器
+      var generateReplyBtn = document.getElementById("generate-reply-btn");
+      var replyOutput = document.getElementById("reply-output");
+      var replyFeedback = document.getElementById("reply-copy-feedback");
+
+      function selectedRadioValue(name) {
+        var el = document.querySelector('input[name="' + name + '"]:checked');
+        return el ? el.value : "（尚未選擇）";
+      }
+
+      generateReplyBtn.addEventListener("click", function () {
+        var q1 = selectedRadioValue("q1");
+        var q1Note = (document.getElementById("q1-note").value || "").trim();
+        var q2 = selectedRadioValue("q2");
+        var q2Note = (document.getElementById("q2-note").value || "").trim();
+        var q3 = selectedRadioValue("q3");
+        var q3Note = (document.getElementById("q3-note").value || "").trim();
+        var q4Note = (document.getElementById("q4-note").value || "").trim();
+
+        var lines = [
+          "進度簡報看過了，以下回覆確認事項：",
+          "",
+          "1. 總地圖分類與位置指引：" + q1 + (q1Note ? "（補充：" + q1Note + "）" : ""),
+          "2. 先以一～三號建置總地圖與 USB＋Wi-Fi 使用方式：" + q2 + (q2Note ? "（補充：" + q2Note + "）" : ""),
+          "3. 其餘尚未導入的光碟與硬碟媒介：" + q3 + (q3Note ? "（補充：" + q3Note + "）" : "")
+        ];
+        if (q4Note) {
+          lines.push("4. 生涯細節補充：" + q4Note);
+        } else {
+          lines.push("4. 生涯細節補充：待口頭或後續再補充核對。");
+        }
+
+        var draft = lines.join("\n");
+        replyOutput.value = draft;
+        copyToClipboard(draft, function (ok) {
+          replyFeedback.textContent = ok ? "已產生並複製回覆文字，可直接貼上發送。" : "已產生回覆文字，請選取下方框內文字複製。";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
